@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+/.venv/
+.DS_Store
+.env
+/FamaFrench_5_Factors_daily_returns.csv
+/strategy_performance_metrics.csv
+/strategy_weekly_audit.csv
